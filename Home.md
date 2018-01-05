@@ -13,6 +13,7 @@ El curso se ha diseñado para utilizar una computadora de escritorio o portátil
 ## Editor de texto
 Se requiere un editor de texto para escribir los archivos de comandos
 [Notepad++](https://notepad-plus-plus.org)
+
 ## Emulador de linux
 Para lograr ejecutar comandos en lenguaje de linux en el sistema operativo de Windows, es necesario tener una consola o "shell". El Bash es un consola o programa que permite ejecutar las instrucciones introducidas mediante el teclado o mediante un archivo de comandos o "scripts".
 [Git](http://gitforwindows.org)
