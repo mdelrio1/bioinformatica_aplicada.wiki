@@ -11,6 +11,7 @@ Asimismo se utilizará [Biopython](http://biopython.org) para el manejo de secue
 El curso se ha diseñado para utilizar una computadora de escritorio o portátil tipo PC, aunque la mayoría de los procedimientos utilizados han sido creados utilizando una máquina con sistema operativo Apple iOS. En bioinformática se prefiere utilizar Linux y otros lenguajes de código abierto, ya que se tiene mayor flexibilidad, y cuentan con una comunidad de desarrolladores que le dan mantenimiento a los lenguajes. por lo anterior se recomienda revisar las páginas:
 
 ## Editor de texto
+Se requiere un editor de texto para escribir los archivos de comandos
 [Notepad++](https://notepad-plus-plus.org)
 ## Emulador de linux
 Para lograr ejecutar comandos en lenguaje de linux en el sistema operativo de Windows, es necesario tener una consola o "shell". El Bash es un consola o programa que permite ejecutar las instrucciones introducidas mediante el teclado o mediante un archivo de comandos o "scripts".
