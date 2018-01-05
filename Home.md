@@ -8,7 +8,11 @@ Durante el curso se estará trabajando con la plataforma [Jupyter](https://jupyt
 Asimismo se utilizará [Biopython](http://biopython.org) para el manejo de secuencias, por lo que se recomienda revisar la página y de manera particular el [libro de recetas de Biopython](http://biopython.org/DIST/docs/tutorial/Tutorial.html) para familiarizarse con este programa. Este cuenta con la versión en [pdf](http://biopython.org/DIST/docs/tutorial/Tutorial.pdf), por si se prefiere descargarlo.
 
 # Programas
-El curso se ha diseñado para utilizar una computadora de escritorio o portátil tipo PC, aunque la mayoría de los procedimientos utilizados han sido creados utilizando una máquina con sistema operativo Apple iOS. En bioinformática se prefiere utilizar Linux y otros lenguajes de código abierto, ya que se tiene mayor flexibilidad, y cuentan con una comunidad de desarrolladores que le dan mantenimiento a los lenguajes. por lo anterior se recomienda revisar las páginas:
+El curso se ha diseñado para utilizar una computadora de escritorio o portátil tipo PC (con sistema operativo Windows), aunque la mayoría de los procedimientos utilizados han sido creados utilizando una máquina con sistema operativo Apple iOS. En bioinformática se prefiere utilizar Linux y otros lenguajes de código abierto, ya que se tiene mayor flexibilidad, y cuentan con una comunidad de desarrolladores que le dan mantenimiento a los lenguajes. 
+Pero es muy común que las personas involucradas en aspectos biológicos tiendan a utilizar el sistema Windows, principalmente por los costos (Apple) o conocimiento de cómputo más o menos avanzado (Linux).
+Por lo anterior, se ha desarrollado los procedimientos tomando en cuenta el sistema Windows, principalmente, aunque se colocarán bitácoras electrónicas para el sistema iOS.
+
+Se recomienda revisar las páginas:
 
 ## Editor de texto
 Se requiere un editor de texto para escribir los archivos de comandos
@@ -19,3 +23,9 @@ Para lograr ejecutar comandos en lenguaje de linux en el sistema operativo de Wi
 [Git](http://gitforwindows.org)
 
 En iOS no se requiere emulador, dado que este sistema es derivado de Unix
+
+## GitHub cliente local
+
+Durante el curso se estará utilizando el Github, que es un servicio de repositorio. Este ofrece un control en la distribución del Git y tiene otras facilidades.
+
+Hay GitHub Desktop para Mac y Windows
